@@ -1,0 +1,23 @@
+# Banco de dados
+dados/*.txt
+
+# Relatórios gerados
+relatorios/*.txt
+
+# Backups
+backups/*.txt
+
+# Arquivos temporários
+*.tmp
+*.log
+*.bak
+*~
+
+# Configurações locais
+.env
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+======================================
+       RELATORIO DE EXECUCAO
+======================================
+Usuario: nedethales
+Diretorio pessoal: /home/nedethales
+Caminho do sistema: /usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+Diretorio de saida: /home/nedethales/atividades-shell/relatorios
+Nome do arquivo: relatorio_execucao.txt
+Data e hora: 27/11/2026 11:07:13
+Script executado: ./atividade_variaveis.sh
+Status: Execucao concluida com sucesso!
+======================================

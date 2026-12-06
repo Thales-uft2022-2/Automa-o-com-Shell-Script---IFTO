@@ -1,0 +1,2 @@
+Nome;Idade;Curso;Cidade
+Thales Marques ;29;sisp;palmas- to
